@@ -1,0 +1,17 @@
+<html>
+<head>
+  <title>Descargando lista M3U...</title>
+  <script>
+    window.onload = function() {
+      // URL de tu archivo M3U en GitHub (raw)
+      const url = 'https://raw.githubusercontent.com/P3K1S/CANAL-FAMILIA/refs/heads/main/mx%20.m3u';
+      
+      // Forzar descarga
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'playlist.m3u'; // Nombre del archivo descargado
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    };
+  </script>
