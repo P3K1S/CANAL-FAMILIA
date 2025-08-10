@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
   <title>Descargando lista M3U...</title>
@@ -15,3 +16,8 @@
       document.body.removeChild(a);
     };
   </script>
+</head>
+<body>
+  <p>Descargando tu lista M3U...</p>
+</body>
+</html>
